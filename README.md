@@ -31,6 +31,12 @@ typedef struct binary_tree_s binary_tree_t;
 | `8-binary_tree_postorder.c` | Post-order traversal |
 | `9-binary_tree_height.c` | Measures the height of a binary tree |
 
+## Requirements
+
+- Ubuntu 20.04 LTS, gcc with `-Wall -Werror -Wextra -pedantic -std=gnu89`
+- Betty coding style
+- No global variables, no more than 5 functions per file
+
 ## Compilation
 
 ```
